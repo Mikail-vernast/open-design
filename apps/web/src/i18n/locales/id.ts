@@ -444,7 +444,7 @@ export const id: Dict = {
   'entry.discordAria': 'Gabung Discord Open Design',
   'entry.discordAriaWithOnline': 'Gabung Discord Open Design - {online}',
   'entry.discordOnlineLabel': '{count} online',
-  'entry.followXLabel': 'Ikuti @nexudotio di X',
+  'entry.followXLabel': 'Ikuti @OpenDesignHQ di X',
   'entry.resizeAria': 'Ubah ukuran sidebar',
   'entry.loadingWorkspace': 'Memuat workspace...',
   'entry.useEverywhereTitle': 'Gunakan di mana saja',

@@ -12,7 +12,7 @@
   <a href="https://open-design.ai/">Вебсайт</a> ·
   <a href="https://open-design.ai/">Завантажити</a> ·
   <a href="https://discord.gg/qhbcCH8Am4">Discord</a> ·
-  <a href="https://x.com/nexudotio">Стежити за @nexudotio</a>
+  <a href="https://x.com/OpenDesignHQ">Стежити за @OpenDesignHQ</a>
 </p>
 
 <p align="center">
@@ -586,7 +586,7 @@ pnpm guard && pnpm --filter @open-design/plugin-runtime typecheck
 За кожним каналом — реальні люди.
 
 - 💬 **Discord** — щоденний чат, обмін плагінами, запитання → [**discord.gg/qhbcCH8Am4**](https://discord.gg/qhbcCH8Am4)
-- 🐦 **X / Twitter** — нотатки до релізів, віхи, закулісся → [**@nexudotio**](https://x.com/nexudotio)
+- 🐦 **X / Twitter** — нотатки до релізів, віхи, закулісся → [**@OpenDesignHQ**](https://x.com/OpenDesignHQ)
 - 🗣️ **GitHub Discussions** — глибокі Q&A, RFC, «покажи свою роботу» → [**Discussions**](https://github.com/nexu-io/open-design/discussions)
 - 🐛 **GitHub Issues** — звіти про баги, запити на функції → [**Issues**](https://github.com/nexu-io/open-design/issues)
 

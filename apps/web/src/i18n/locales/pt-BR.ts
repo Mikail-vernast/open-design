@@ -444,7 +444,7 @@ export const ptBR: Dict = {
   'entry.discordAria': 'Entre no Discord do Open Design',
   'entry.discordAriaWithOnline': 'Entre no Discord do Open Design - {online}',
   'entry.discordOnlineLabel': '{count} online',
-  'entry.followXLabel': 'Siga @nexudotio no X',
+  'entry.followXLabel': 'Siga @OpenDesignHQ no X',
   'entry.resizeAria': 'Redimensionar barra lateral',
   'entry.loadingWorkspace': 'Carregando área de trabalho…',
   'entry.useEverywhereTitle': 'Usar em qualquer lugar',

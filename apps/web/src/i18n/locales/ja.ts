@@ -444,7 +444,7 @@ export const ja: Dict = {
   'entry.discordAria': 'Open Design の Discord に参加',
   'entry.discordAriaWithOnline': 'Open Design の Discord に参加 - {online}',
   'entry.discordOnlineLabel': '{count} 人がオンライン',
-  'entry.followXLabel': 'X で @nexudotio をフォロー',
+  'entry.followXLabel': 'X で @OpenDesignHQ をフォロー',
   'entry.resizeAria': 'サイドバーをリサイズ',
   'entry.loadingWorkspace': 'ワークスペースを読み込み中…',
   'entry.useEverywhereTitle': 'どこでも使う',

@@ -24,7 +24,7 @@ import { Icon } from './Icon';
 import { SocialShareGrid } from './SocialShareGrid';
 
 const DISCORD_URL = 'https://discord.gg/mHAjSMV6gz';
-const X_URL = 'https://x.com/nexudotio';
+const X_URL = 'https://x.com/OpenDesignHQ';
 
 export type EntrySettingsSection =
   | 'execution'

@@ -444,7 +444,7 @@ export const tr: Dict = {
   'entry.discordAria': 'Open Design Discord\'una katılın',
   'entry.discordAriaWithOnline': 'Open Design Discord\'una katılın - {online}',
   'entry.discordOnlineLabel': '{count} çevrimiçi',
-  'entry.followXLabel': 'X\'te @nexudotio hesabını takip et',
+  'entry.followXLabel': 'X\'te @OpenDesignHQ hesabını takip et',
   'entry.resizeAria': 'Yan çubuğu yeniden boyutlandır',
   'entry.loadingWorkspace': 'Çalışma alanı yükleniyor…',
   'entry.useEverywhereTitle': 'Her yerde kullan',

@@ -444,7 +444,7 @@ export const ru: Dict = {
   'entry.discordAria': 'Присоединиться к Discord-сообществу Open Design',
   'entry.discordAriaWithOnline': 'Присоединиться к Discord-сообществу Open Design — {online}',
   'entry.discordOnlineLabel': '{count} онлайн',
-  'entry.followXLabel': 'Подписаться на @nexudotio в X',
+  'entry.followXLabel': 'Подписаться на @OpenDesignHQ в X',
   'entry.resizeAria': 'Изменить размер боковой панели',
   'entry.loadingWorkspace': 'Загрузка рабочего пространства…',
   'entry.useEverywhereTitle': 'Использовать везде',

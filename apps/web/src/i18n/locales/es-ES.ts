@@ -444,7 +444,7 @@ export const esES: Dict = {
   'entry.discordAria': 'Únete al Discord de Open Design',
   'entry.discordAriaWithOnline': 'Únete al Discord de Open Design - {online}',
   'entry.discordOnlineLabel': '{count} en línea',
-  'entry.followXLabel': 'Sigue a @nexudotio en X',
+  'entry.followXLabel': 'Sigue a @OpenDesignHQ en X',
   'entry.resizeAria': 'Redimensionar barra lateral',
   'entry.loadingWorkspace': 'Cargando espacio de trabajo…',
   'entry.useEverywhereTitle': 'Usar en todas partes',

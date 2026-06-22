@@ -444,7 +444,7 @@ export const hu: Dict = {
   'entry.discordAria': 'Csatlakozás az Open Design Discordhoz',
   'entry.discordAriaWithOnline': 'Csatlakozás az Open Design Discordhoz - {online}',
   'entry.discordOnlineLabel': '{count} online',
-  'entry.followXLabel': 'Kövesd a @nexudotio fiókot az X-en',
+  'entry.followXLabel': 'Kövesd a @OpenDesignHQ fiókot az X-en',
   'entry.resizeAria': 'Oldalsáv átméretezése',
   'entry.loadingWorkspace': 'Munkaterület betöltése…',
   'entry.useEverywhereTitle': 'Használat bárhol',

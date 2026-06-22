@@ -444,7 +444,7 @@ export const th: Dict = {
   'entry.discordAria': 'เข้าร่วม Discord ของ Open Design',
   'entry.discordAriaWithOnline': 'เข้าร่วม Discord ของ Open Design - {online}',
   'entry.discordOnlineLabel': 'ออนไลน์ {count} คน',
-  'entry.followXLabel': 'ติดตาม @nexudotio บน X',
+  'entry.followXLabel': 'ติดตาม @OpenDesignHQ บน X',
   'entry.resizeAria': 'ปรับขนาดแถบด้านข้าง',
   'entry.loadingWorkspace': 'กำลังโหลดพื้นที่ทำงาน…',
   'entry.useEverywhereTitle': 'ใช้ได้ทุกที่',

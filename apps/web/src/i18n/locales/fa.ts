@@ -444,7 +444,7 @@ export const fa: Dict = {
   'entry.discordAria': 'به Discord اوپن دیزاین بپیوندید',
   'entry.discordAriaWithOnline': 'به Discord اوپن دیزاین بپیوندید - {online}',
   'entry.discordOnlineLabel': '{count} آنلاین',
-  'entry.followXLabel': 'دنبال کردن @nexudotio در X',
+  'entry.followXLabel': 'دنبال کردن @OpenDesignHQ در X',
   'entry.resizeAria': 'تغییر اندازه نوار کناری',
   'entry.loadingWorkspace': 'در حال بارگذاری فضای کاری…',
   'entry.useEverywhereTitle': 'استفاده در همه‌جا',
