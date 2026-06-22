@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "vernast-is-een-belgisch-design-system-mqoy5wld",
+  "title": "Vernast is een Belgisch Design System",
+  "version": "0.1.0",
+  "description": "A reusable Open Design design-system package extracted from the **live Vernast CRM** and brand assets. Use it as the visual source of truth for any future Vernast surface — public site, internal CRM, partner portal, prot",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
