@@ -1,0 +1,40 @@
+{
+  "candidateId": "b9a22e97-0de2-4007-a930-100becfd7025",
+  "projectId": "ds-vernast-is-een-belgisch-design-system",
+  "runId": "8976167c-d6b4-443f-b697-60a055b07cf4",
+  "conversationId": "eb316010-bb6a-4a45-b6d6-0b4f23bb0fb6",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1782116336132
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6634,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4098,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3562,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 13322,
+      "copied": true
+    }
+  ]
+}
